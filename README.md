@@ -37,6 +37,27 @@ Last updated: 2026-04-07
 To publish a new repository from this template, update `mkdocs.yml`, add pages under
 `docs/` and to the `nav`, then set the repository **Pages** source to **GitHub Actions**.
 
+## GitHub Pages branding rule
+
+All Pages sites created from this template must show the Cloud2BR Microsoft
+Learning Hub logo in the header and use it as the favicon. For MkDocs
+Material, keep these settings alongside any other theme or extra options:
+
+```yaml
+theme:
+  name: material
+  logo: https://avatars.githubusercontent.com/u/195347873?v=4
+  favicon: https://avatars.githubusercontent.com/u/195347873?v=4
+extra:
+  generator: false
+```
+
+The `extra.generator: false` setting removes the default Material for
+MkDocs footer attribution without removing project copyright notices.
+The Pages workflow checks every generated HTML page for the logo, favicon,
+and absence of that attribution before deployment. For other site
+generators, apply the equivalent branding and verify the published pages.
+
 ## Required Markdown Header
 
 > Within this org, every tracked Markdown file must include the following block immediately below the main `# Title` line. The location line can vary, but it must exist. The GitHub badge line, the `Cloud2BR OSS - Learning Hub` org link line, the date format, and the separator are org-wide standard and must match this structure exactly. The `Validate and Fix Markdown` workflow checks every tracked `.md` file against this header pattern on pull requests.

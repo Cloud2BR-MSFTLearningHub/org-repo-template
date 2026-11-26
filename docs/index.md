@@ -26,4 +26,5 @@ and last-updated date automatically.
 1. Update `site_name`, `site_url`, `repo_url`, and `repo_name` in `mkdocs.yml`.
 2. Add pages under `docs/` and list them in the `nav` section of `mkdocs.yml`.
 3. Keep the standard header block at the top of every Markdown file.
-4. In the repository settings, set the Pages source to **GitHub Actions**.
+4. Keep the Cloud2BR header logo, favicon, and `extra.generator: false` settings in `mkdocs.yml`.
+5. In the repository settings, set the Pages source to **GitHub Actions**.
