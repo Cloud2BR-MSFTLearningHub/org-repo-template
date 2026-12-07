@@ -19,7 +19,7 @@ Last updated: 2026-04-07
 | `.github/workflows/update-md-date.yml` | Pull requests to `main` | Looks at the full PR diff, updates the `Last updated:` line inside the standard Markdown header block for changed Markdown files, and pushes the result back to the PR branch. |
 | `.github/workflows/validate_and_fix_notebook.yml` | Pull requests to `main` | Validates Jupyter notebooks, normalizes widget metadata when needed, and commits notebook-format fixes back to the PR branch. |
 | `.github/workflows/use-visitor-counter.yml` | Pull requests to `main` and manual runs | Runs the vendored visitor-counter script stored in this repo to refresh Markdown counter badges and `metrics.json`, then commits the updated repository traffic data. |
-| `.github/workflows/deploy-github-pages.yml` | Push and pull requests to `main`, and manual runs | Builds the MkDocs Material documentation site with `mkdocs build --strict` and, on `main`, deploys it to GitHub Pages. |
+| `.github/workflows/deploy-github-pages.yml` | Pushes and pull requests to `main` that change documented site or build paths, and manual runs | Builds the MkDocs Material documentation site with `mkdocs build --strict` and, on `main`, deploys it to GitHub Pages. |
 
 ## Documentation site (GitHub Pages)
 
